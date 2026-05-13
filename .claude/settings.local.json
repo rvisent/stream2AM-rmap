@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:radiomap.eu)",
+      "WebFetch(domain:icestreaming.rai.it)",
+      "Bash(python *)",
+      "Bash(Get-ChildItem *)",
+      "Bash(Get-Content main/CMakeLists.txt)",
+      "Bash(Select-String \"SRCS\")",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

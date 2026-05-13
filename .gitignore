@@ -1,0 +1,30 @@
+# Build artifacts
+build/
+managed_components/
+dependencies.lock
+
+# Config files (generated)
+sdkconfig
+sdkconfig.old
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Credentials (use credentials.h.example as template)
+main/credentials.h
+
+# Other
+docs/
+Elektor/
+tmpclaude-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep only defaults
+!sdkconfig.defaults
